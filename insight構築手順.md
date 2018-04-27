@@ -28,8 +28,6 @@
 # ufw allow 22
 # ufw allow 80
 # ufw allow 443
-# ufw allow 9252
-# ufw allow 9253
 # ufw enable
 # ufw status
 ```
@@ -55,7 +53,7 @@ $ tar xvzf bitzeny-2.0.1-x86_64-linux-gnu.tar.gz
 $ sudo cp ~/bitzeny-2.0.1/bin/bitzeny{d,-cli,-tx} /usr/local/bin/
 ```
 
-時間短縮のため、ローカルからブロックチェーンデータ(`%APPDATA%/BitZeny`)をZIP圧縮して持ってきて`~/.bitzeny`に展開しておく。`wallet.dat`等は不要なファイルを削除する。
+時間短縮のため、ローカルからブロックチェーンデータ(`%APPDATA%/BitZeny`)をZIP圧縮して持ってきて`~/.bitzeny`に展開しておく。`wallet.dat`等の不要なファイルは削除する。
 
 ```
 $ unzip BitZeny.zip
@@ -98,7 +96,7 @@ $ bitzenyd -daemon
 
 ## insightのインストール
 
-### 下準備: nvm v0.10.48のインストール
+### 下準備: nvmにてNode v0.10.48のインストール
 
 ```
 $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
