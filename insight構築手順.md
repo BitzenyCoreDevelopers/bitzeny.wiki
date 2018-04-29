@@ -8,11 +8,11 @@
 
 以下、`root`にて作業する。
 
-### apt-get更新
+### aptによるパッケージ更新
 
 ```
-# apt-get update
-# apt-get upgrade
+# apt update
+# apt upgrade
 ```
 
 ### webmasterユーザー作成（bitzenydとinsight用のユーザー）
