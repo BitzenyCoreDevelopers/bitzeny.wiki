@@ -37,7 +37,7 @@
 ### 必要なパッケージのインストール
 
 ```
-$ sudo apt-get install build-essential curl git nginx python unzip
+$ sudo apt install build-essential curl git nginx python unzip
 ```
 
 ここまで済んだら、一旦exitして再ログインする。
