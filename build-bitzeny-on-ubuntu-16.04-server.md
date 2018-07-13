@@ -1,4 +1,4 @@
-## Installing BitZeny on Ubuntu 16.04 Server
+## Installing BitZeny `z2.0.x` on Ubuntu 16.04 Server
 
 #### Adding Bitcoin Repo to install `libdb4.8-dev` and `libdb4.8++-dev`
 
