@@ -1,4 +1,5 @@
 # transfer alice's bitzeny blockchain data to bob via ssh
+Except `private key` and personal data of `wallet.dat`, only blockchain data is transfered to speed up wallet sync. It usually takes more than four days, but this can shorten the time to less than 30 minutes.
 
 ### target server (bob@222.222.222.222)
 You must exit bitzenyd before transfering.
