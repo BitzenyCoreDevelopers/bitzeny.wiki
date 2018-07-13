@@ -48,6 +48,9 @@ git checkout z2.0.x && \
 ./configure && make
 ```
 
+
+***
+
 #### Run `bitzenyd`
 
 Main Net
