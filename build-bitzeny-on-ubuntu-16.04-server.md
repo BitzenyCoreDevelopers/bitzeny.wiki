@@ -45,7 +45,8 @@ git clone https://github.com/BitzenyCoreDevelopers/bitzeny.git && \
 cd bitzeny/ && \
 git checkout z2.0.x && \
 ./autogen.sh && \
-./configure && make
+./configure && \
+make
 ```
 
 
