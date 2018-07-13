@@ -51,6 +51,9 @@ git checkout z2.0.x && \
 #### Run `bitzenyd`
 
 Main Net
+
 `./src/bitzenyd`
+
 Test Net
+
 `./src/bitzenyd -testnet`
